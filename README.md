@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Vikas Patil 👋
 
-<!--
-**vikaspatil06/vikaspatil06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech CSE @ Symbiosis Institute of Technology, Pune (Class of 2028) · Web Developer**
 
-Here are some ideas to get you started:
+I build practical web software people can actually use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently building
+**[Skillzify](https://skillzify.me)** — a free Python learning platform with **250 lessons**, quizzes, coding challenges, XP & streaks, an in-browser compiler and an AI tutor that explains your code and errors.
+→ Live: https://skillzify.me · Code: [vikaspatil06/skillzify-v2](https://github.com/vikaspatil06/skillzify-v2)
+
+## 🏆 Highlights
+- **CodeCrafters India** — Top 50 of 1,000+ teams with Team Skillzify ([BriefReady](https://github.com/vikaspatil06/briefready-codecrafters))
+- **Published research** — “AI-Driven Python Compiler & Algorithm Flowchart Generator”, IJRPR (March 2025)
+- **Web Developer Intern** — Infeanet Digital Solutions, Pune (2024), Runner-Up in the group project competition
+- **142-lesson study platform** — [Full Stack Development with AI Roadmap](https://vikaspatil06.github.io/full-stack-development-with-ai-roadmap/)
+
+## 🛠️ Tech I work with
+HTML · CSS · JavaScript · Python · Java · C / C++ · Bootstrap · Pyodide · MySQL · SQLite · Git & GitHub
+
+## 📫 Connect
+- LinkedIn: https://www.linkedin.com/in/vikas-patil-2739512ab
+- Email: patil.vikas6306@gmail.com
+- Instagram: [@vikaseditzz21](https://www.instagram.com/vikaseditzz21) · X: [@VikasPatil06](https://x.com/VikasPatil06)
